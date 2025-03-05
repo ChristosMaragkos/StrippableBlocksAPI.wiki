@@ -32,4 +32,4 @@ Replace `StrippableBlocksAPIWiki:curse_maven_snippet_here` with the CurseMaven s
 
 After adding the dependency and repositories, sync your project in your IDE (e.g., IntelliJ IDEA or Eclipse) to download StrippableBlocksAPI and its dependencies.
 
-Once you have completed this, StrippableBlocksAPI will be ready to use in your mod and you can procceed with Usage and Integration.
+Once you have completed this, StrippableBlocksAPI will be ready to use in your mod and you can procceed with Block Registration.
