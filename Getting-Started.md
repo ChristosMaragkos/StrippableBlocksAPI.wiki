@@ -22,7 +22,7 @@ Once CurseMaven is added, include StrippableBlocksAPI as a hard dependency in th
 
 ```groovy
 dependencies {
-    modCompile "com.example:strippableblocks-api:1.0.0"
+    modImplementation "StrippableBlocksAPIWiki:curse_maven_snippet_here"
 }
 ```
 
