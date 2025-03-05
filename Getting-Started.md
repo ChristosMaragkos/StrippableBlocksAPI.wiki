@@ -26,7 +26,7 @@ dependencies {
 }
 ```
 
-Replace `1.0.0` with the version of StrippableBlocksAPI that you are using, which can be found on the mod’s [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/strippableblocks-api)](https://www.curseforge.com/minecraft/mc-mods/strippableblocks-api).
+Replace `1.0.0` with the version of StrippableBlocksAPI that you are using, which can be found on the mod’s [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/strippableblocks-api).
 
 #### 2. **Sync Your Project**
 
